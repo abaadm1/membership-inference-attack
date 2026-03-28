@@ -37,6 +37,7 @@ Reported on the course leaderboard:
 | `public_features_sample.csv` | Optional tabular snapshot (simpler features + membership) for quick inspection |
 | `requirements.txt` | Python dependencies |
 | `submit_predictions.py` | **Optional** HTTP submit helper (`MIA_SUBMIT_URL` / `MIA_SUBMIT_TOKEN`) |
+| `LICENSE` | MIT License (this repository’s original code and docs) |
 
 Large binaries use **Git LFS** (see `.gitattributes`). After clone, run `git lfs pull` if `.pt` files are missing.
 
@@ -62,6 +63,6 @@ Artifacts written next to the script: `mia_attack_model.pkl`, `mia_feature_scale
 
 If you still have access to a grading server, use `submit_predictions.py` with your CSV (default `membership_predictions.csv`) and set `MIA_SUBMIT_URL` and `MIA_SUBMIT_TOKEN` in the environment (never commit tokens). -->
 
-## License
+<!-- ## License
 
-Specify a license if you open-source this repo (e.g. MIT). Course datasets and checkpoints may have separate terms—check your course policy before redistribution.
+Specify a license if you open-source this repo (e.g. MIT). Course datasets and checkpoints may have separate terms—check your course policy before redistribution. -->
