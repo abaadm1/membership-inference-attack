@@ -58,9 +58,9 @@ python train_membership_inference.py
 
 Artifacts written next to the script: `mia_attack_model.pkl`, `mia_feature_scaler.pkl`, `mia_selected_feature_names.pkl`.
 
-## Optional: course-style submission
+<!-- ## Optional: course-style submission
 
-If you still have access to a grading server, use `submit_predictions.py` with your CSV (default `membership_predictions.csv`) and set `MIA_SUBMIT_URL` and `MIA_SUBMIT_TOKEN` in the environment (never commit tokens).
+If you still have access to a grading server, use `submit_predictions.py` with your CSV (default `membership_predictions.csv`) and set `MIA_SUBMIT_URL` and `MIA_SUBMIT_TOKEN` in the environment (never commit tokens). -->
 
 ## License
 
